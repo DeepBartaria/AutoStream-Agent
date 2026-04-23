@@ -1,0 +1,22 @@
+[
+  {
+    "category": "Pricing & Features",
+    "title": "Basic Plan",
+    "content": "The Basic Plan costs $29/month. It includes 10 videos per month and exports videos in 720p resolution."
+  },
+  {
+    "category": "Pricing & Features",
+    "title": "Pro Plan",
+    "content": "The Pro Plan costs $79/month. It includes unlimited videos, exports videos in 4K resolution, and includes AI captions."
+  },
+  {
+    "category": "Company Policies",
+    "title": "Refund Policy",
+    "content": "There are no refunds after 7 days of purchase."
+  },
+  {
+    "category": "Company Policies",
+    "title": "Support Policy",
+    "content": "24/7 support is available only on the Pro plan."
+  }
+]
